@@ -1,0 +1,29 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "astroknot.club",
+    "description": "",
+    "home_page_url": "https://cordovinian.github.io/astroknot.club",
+    "feed_url": "https://cordovinian.github.io/astroknot.club/feed.json",
+    "user_comment": "",
+    "icon": "https://cordovinian.github.io/astroknot.club/media/website/LEM.jpg",
+    "author": {
+        "name": "M@"
+    },
+    "items": [
+        {
+            "id": "https://cordovinian.github.io/astroknot.club/helloastroknotclub/",
+            "url": "https://cordovinian.github.io/astroknot.club/helloastroknotclub/",
+            "title": "Hello.Astroknot.Club",
+            "summary": "Welcome to the home page. There really isn’t much to put here yet. Github",
+            "content_html": "<p>Welcome to the home page. There really isn’t much to put here yet.</p><h1 id=\"links\">Links</h1>\n<ul>\n<li>Made with <a href=\"https://getpublii.com/\">Publii</a></li>\n<li>Hosted on <a href=\"https://pages.cloudflare.com/\">Cloudflare Pages</a></li>\n</ul>\n<h1 id=\"me\">Me</h1>\n<p><a href=\"https://github.com/cordovinian\">Github</a></p>",
+            "image": "https://cordovinian.github.io/astroknot.club/media/posts/1/LEM.jpg",
+            "author": {
+                "name": "M@"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-07-13T09:00:33-07:00",
+            "date_modified": "2026-07-13T09:02:09-07:00"
+        }
+    ]
+}

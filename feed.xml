@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>astroknot.club</title>
+    <link href="https://cordovinian.github.io/astroknot.club/feed.xml" rel="self" />
+    <link href="https://cordovinian.github.io/astroknot.club" />
+    <updated>2026-07-13T09:02:09-07:00</updated>
+    <author>
+        <name>M@</name>
+    </author>
+    <id>https://cordovinian.github.io/astroknot.club</id>
+
+    <entry>
+        <title>Hello.Astroknot.Club</title>
+        <author>
+            <name>M@</name>
+        </author>
+        <link href="https://cordovinian.github.io/astroknot.club/helloastroknotclub/"/>
+        <id>https://cordovinian.github.io/astroknot.club/helloastroknotclub/</id>
+        <media:content url="https://cordovinian.github.io/astroknot.club/media/posts/1/LEM.jpg" medium="image" />
+
+        <updated>2026-07-13T09:00:33-07:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://cordovinian.github.io/astroknot.club/media/posts/1/LEM.jpg" alt="" />
+                    Welcome to the home page. There really isn’t much to put here yet. Github
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://cordovinian.github.io/astroknot.club/media/posts/1/LEM.jpg" class="type:primaryImage" alt="" /></p>
+                <p>Welcome to the home page. There really isn’t much to put here yet.</p><h1 id="links">Links</h1>
+<ul>
+<li>Made with <a href="https://getpublii.com/">Publii</a></li>
+<li>Hosted on <a href="https://pages.cloudflare.com/">Cloudflare Pages</a></li>
+</ul>
+<h1 id="me">Me</h1>
+<p><a href="https://github.com/cordovinian">Github</a></p>
+            ]]>
+        </content>
+    </entry>
+</feed>
